@@ -1,10 +1,10 @@
 # Where you watch Typsy content
-Your team can watch Typsy content in one of two places:
+You can watch Typsy content in one of two places:
 
 1. **[In the Typsy platform](#in-the-typsy-platform):** learners sign in to Typsy directly. They get the full Typsy library, their training, and their certificates and badges.
 2. **[In your own LMS](#in-your-own-lms):** learners launch Typsy content from your Learning Management System (LMS) using LTI or SCORM, so your LMS stays their single platform.
 
-Neither needs a custom integration. You only need an [integration](#integrations) to connect Typsy to your other systems, such as Single Sign On or your HR system.
+Neither needs a custom integration. You only need an [integration](#integrations) to connect Typsy to your other systems, such as Single Sign On, your HR system or if your LMS has custom requirements.
 
 ## In the Typsy platform
 Learners sign in to Typsy directly. You manage who has access in Typsy, or keep it in step with your own systems using the [integrations](#integrations) below.
