@@ -45,6 +45,6 @@ You only need an integration when Typsy has to connect to your other systems. Th
 | Learning records (xApi) | Typsy pushes learner progress and completions to your LMS or reporting system | [xApi](xApi.md) |
 | Custom requirements | An LMS with special requirements, or a custom extract or report | Contact us |
 
-The [original API](Api.md) is deprecated and replaced by [API V2](ApiV2.md).
+The [original API](Api.md) has been retired. Use [API V2](ApiV2.md) instead.
 
 Contact us and we'll help you choose the right approach.
